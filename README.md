@@ -3,7 +3,11 @@
 This is my reproduction of **CURROT**, from *Curriculum Reinforcement Learning via Constrained Optimal
 Transport* by Klink, Yang, D'Eramo, Pajarinen and Peters (ICML 2022), together with the baselines the
 paper compares against and a small extension of my own. Everything is written from scratch in NumPy and
-SciPy, runs on a CPU, and the whole study is reproduced by one command.
+SciPy, runs on a CPU.
+
+Term paper for the Reinforcement Learning course, 
+M.Tech in Computer Science and Engineering (AI), Digital University Kerala.
+
 
 ## The problem
 
