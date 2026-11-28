@@ -1,4 +1,4 @@
-# CURROT on the two-gate point mass, with a mode-balanced extension
+# Mode balanced CURROT on the two-gate point mass
 
 This is my reproduction of **CURROT**, from *Curriculum Reinforcement Learning via Constrained Optimal
 Transport* by Klink, Yang, D'Eramo, Pajarinen and Peters (ICML 2022), together with the baselines the
