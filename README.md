@@ -76,39 +76,6 @@ Where the training contexts are at epochs 1, 40, 80 and 200 (seed 0):
 Full table: [`figures/summary.md`](figures/summary.md). The complete run log is in `logs/run.log`
 (18 runs, 37 minutes on 2 CPU cores).
 
-## Running it
-
-```bash
-pip install -r requirements.txt
-python main.py --report-only        # rebuild the table and figures from the saved runs (seconds)
-python main.py                      # retrain everything: 6 methods x 3 seeds (about 40 min on 2 cores)
-```
-
-Finished runs are skipped, and an interrupted run continues from its last checkpoint with identical
-results. Useful options: `--methods currot currot_balanced`, `--seeds 0`, `--jobs 4` (runs in parallel).
-To retrain without touching the saved results, add `--results results_new --figures figures_new`.
-
-## Code layout
-
-```
-main.py                    entry point: trains the unfinished runs, then writes the report
-currot/
-  config.py                every setting in one place, with its source
-  trainer.py               the training loop (Algorithm 1), evaluation, checkpoints
-  ppo.py                   PPO (actor-critic), written in NumPy to match Stable-Baselines3 1.3.0
-  envs/                    base.py (context space, target, episode runner), point_mass.py (the task)
-  teachers/                base.py (Default, Random), sprl.py, currot.py (all three CURROT versions)
-  estimators.py            the performance estimate: Nadaraya-Watson and Gaussian process
-  ot.py                    optimal transport: assignment, W2, sliced-Wasserstein step
-  analysis.py              results table and figures
-results/<method>/seed_<k>/ log.jsonl, summary.json, curriculum.npz, policy.npz, config.json
-figures/                   summary.md, summary.csv, learning_curves.png, gates.png, curricula.png
-logs/run.log               progress log of the full run
-```
-
-To add a task, write an environment and a `make_<task>()` in `currot/envs/` and register it in `TASKS`.
-To add a method, subclass `Teacher` in `currot/teachers/` and add it to `make_teacher`.
-
 ## Limitations
 
 Three seeds and one environment. The balanced version needs to know the target's modes (here, the two
