@@ -1,0 +1,9 @@
+{
+  "method": "default",
+  "seed": 0,
+  "iterations": 200,
+  "final_eval_return": 2.4241814100011787,
+  "final_eval_success": 0.0,
+  "final_eval_passed": 0.0,
+  "minutes": 2.785370961825054
+}

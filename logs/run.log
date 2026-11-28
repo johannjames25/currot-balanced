@@ -1,0 +1,24 @@
+2026-11-17 07:55:07  Training default, random, sprl, currot_paper, currot, currot_balanced on seeds [0, 1, 2]
+2026-11-17 07:55:07  18 runs to train (0 already finished), 2 at a time
+2026-11-17 07:57:51  [ 1/18] Default                    seed 1  passed 0.00  success 0.00  (2.7 min)
+2026-11-17 07:57:54  [ 2/18] Default                    seed 0  passed 0.00  success 0.00  (2.8 min)
+2026-11-17 08:00:35  [ 3/18] Default                    seed 2  passed 0.00  success 0.00  (2.7 min)
+2026-11-17 08:00:38  [ 4/18] Random                     seed 0  passed 0.48  success 0.25  (2.7 min)
+2026-11-17 08:03:17  [ 5/18] Random                     seed 1  passed 0.10  success 0.06  (2.7 min)
+2026-11-17 08:03:21  [ 6/18] Random                     seed 2  passed 0.32  success 0.08  (2.7 min)
+2026-11-17 08:09:55  [ 7/18] SPRL                       seed 1  passed 0.49  success 0.49  (6.6 min)
+2026-11-17 08:10:17  [ 8/18] SPRL                       seed 0  passed 0.49  success 0.49  (7.0 min)
+2026-11-17 08:14:37  [ 9/18] CURROT (paper)             seed 0  passed 1.00  success 0.61  (4.3 min)
+2026-11-17 08:17:31  [10/18] SPRL                       seed 2  passed 0.50  success 0.50  (7.6 min)
+2026-11-17 08:18:52  [11/18] CURROT (paper)             seed 1  passed 0.98  success 0.22  (4.2 min)
+2026-11-17 08:21:56  [12/18] CURROT (paper)             seed 2  passed 0.97  success 0.50  (4.4 min)
+2026-11-17 08:22:14  [13/18] CURROT (authors' improved) seed 0  passed 0.98  success 0.98  (3.4 min)
+2026-11-17 08:25:17  [14/18] CURROT (authors' improved) seed 1  passed 0.93  success 0.93  (3.3 min)
+2026-11-17 08:25:36  [15/18] CURROT (authors' improved) seed 2  passed 0.98  success 0.98  (3.4 min)
+2026-11-17 08:28:34  [16/18] CURROT, balanced (mine)    seed 0  passed 1.00  success 1.00  (3.3 min)
+2026-11-17 08:28:52  [17/18] CURROT, balanced (mine)    seed 1  passed 0.95  success 0.95  (3.3 min)
+2026-11-17 08:31:54  [18/18] CURROT, balanced (mine)    seed 2  passed 0.98  success 0.98  (3.3 min)
+2026-11-17 08:31:54  All runs finished in 37 min
+2026-11-17 08:31:56  Results table and figures written to figures/
+2026-11-17 08:32:10  Results table and figures written to figures/
+2026-11-17 10:26:45  Results table and figures written to figures/

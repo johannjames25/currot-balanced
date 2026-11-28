@@ -1,0 +1,9 @@
+{
+  "method": "currot_balanced",
+  "seed": 0,
+  "iterations": 200,
+  "final_eval_return": 6.831001280750417,
+  "final_eval_success": 1.0,
+  "final_eval_passed": 1.0,
+  "minutes": 3.283344976107281
+}

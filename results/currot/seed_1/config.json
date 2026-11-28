@@ -1,0 +1,43 @@
+{
+  "task": "point_mass",
+  "n_iters": 200,
+  "eval_every": 5,
+  "eval_episodes": 100,
+  "ppo": {
+    "hidden": [
+      128,
+      128,
+      128
+    ],
+    "gamma": 0.95,
+    "gae_lambda": 0.99,
+    "steps_per_iter": 4096,
+    "batch_size": 128,
+    "n_epochs": 10,
+    "lr": 0.0003,
+    "clip": 0.2,
+    "vf_coef": 0.5,
+    "ent_coef": 0.0,
+    "max_grad_norm": 0.5,
+    "adam_eps": 1e-05,
+    "n_envs": 1
+  },
+  "currot": {
+    "delta": 4.0,
+    "epsilon": 0.5,
+    "n_particles": 100,
+    "ep_per_update": 20,
+    "estimator": "nw",
+    "solver": "sampling",
+    "wait_until_threshold": true,
+    "alpha_grid": 101,
+    "balance_modes": false
+  },
+  "sprl": {
+    "delta": 4.0,
+    "kl_eps": 0.25,
+    "kl_threshold": 8000.0,
+    "ep_per_update": 20,
+    "max_iter": 1000
+  }
+}

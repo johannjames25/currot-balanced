@@ -1,0 +1,6 @@
+﻿__pycache__/
+*.pyc
+checkpoint.pkl
+checkpoint.pkl.tmp
+.vscode/
+.ipynb_checkpoints/

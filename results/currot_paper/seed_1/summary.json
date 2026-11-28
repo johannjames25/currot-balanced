@@ -1,0 +1,9 @@
+{
+  "method": "currot_paper",
+  "seed": 1,
+  "iterations": 200,
+  "final_eval_return": 5.007688694197702,
+  "final_eval_success": 0.22,
+  "final_eval_passed": 0.98,
+  "minutes": 4.24735063314438
+}

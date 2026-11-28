@@ -1,0 +1,9 @@
+{
+  "method": "sprl",
+  "seed": 1,
+  "iterations": 200,
+  "final_eval_return": 4.5961151699194,
+  "final_eval_success": 0.49,
+  "final_eval_passed": 0.49,
+  "minutes": 6.561701798439024
+}
